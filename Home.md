@@ -18,7 +18,7 @@ show tables;
 ### subfam2id
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/9w7mg6aw.png)
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/ivxxaqlf.png)
-
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/j5y84rg3.png)
 
 ### subfam2seq
 
@@ -26,12 +26,13 @@ show tables;
 select seq from subfam2seq;
 ```
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/2rhjtrec.png)
-
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/-5bv4e9j.png)
 ---
 
 #### other tables
 ##### ratiomatrix
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/dzcohni8.png)
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/opsgcabt.png)
 ##### geo2id
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/yffc0z8z.png)
 ##### geo2tk
