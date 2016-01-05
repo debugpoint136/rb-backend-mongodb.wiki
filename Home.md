@@ -39,3 +39,8 @@ select seq from subfam2seq;
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/snf6mft2.png)
 ##### subfam2fragment
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/8uxbnd94.png)
+
+----
+getconsensuswig  :)
+
+![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/46ph-prc.png)
