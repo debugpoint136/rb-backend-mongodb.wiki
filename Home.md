@@ -44,3 +44,13 @@ select seq from subfam2seq;
 getconsensuswig  :)
 
 ![](https://dl.dropboxusercontent.com/spa/ry0atqxaxd315xf/46ph-prc.png)
+
+```
+treatment_all: [
+wgEncodeBroadHistoneGm12878H3k36me3StdRawDataRep2
+wgEncodeBroadHistoneGm12878H3k36me3StdRawDataRep1
+
+treatment_unique
+wgEncodeBroadHistoneGm12878ControlStdRawDataRep2
+wgEncodeBroadHistoneGm12878ControlStdRawDataRep1
+```
