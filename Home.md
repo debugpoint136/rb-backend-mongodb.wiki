@@ -71,3 +71,9 @@ wgEncodeBroadHistoneGm12878ControlStdRawDataRep1
 ```
 http://epigenomegateway.wustl.edu/cgi-bin/subtleKnife?repeatbrowser%3Don%26getsubfamcopieswithtk%3Don%26rpbrDbname%3Dhg19repeat%26dbName%3Dhg19%26rpbr_class%3DSINE%26rpbr_family%3DAlu%26rpbr_subfam%3DAluSx1%26chrlst%3Dchr1%2C249250621%2Cchr2%2C243199373%2Cchr3%2C198022430%2Cchr4%2C191154276%2Cchr5%2C180915260%2Cchr6%2C171115067%2Cchr7%2C159138663%2Cchr8%2C146364022%2Cchr9%2C141213431%2Cchr10%2C135534747%2Cchr11%2C135006516%2Cchr12%2C133851895%2Cchr13%2C115169878%2Cchr14%2C107349540%2Cchr15%2C102531392%2Cchr16%2C90354753%2Cchr17%2C81195210%2Cchr18%2C78077248%2Cchr19%2C59128983%2Cchr20%2C63025520%2Cchr21%2C48129895%2Cchr22%2C51304566%2CchrX%2C155270560%2CchrY%2C59373566%26geo%3DGSM733711
 ```
+
+#### THIS can be used to get all the treatment vs Control graph data
+
+```
+curl http://epigenomegateway.wustl.edu/wig%3Don%26rpbrDbname%3Dhg19repeat%26geo%3DGSM733711%26subfam%3DAluSx1
+``` 
